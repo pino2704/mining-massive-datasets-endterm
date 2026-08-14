@@ -288,9 +288,7 @@ Supervisor: **M.Sc. Nguyen Thanh An**
 
 ---
 
-## License
+## Acknowledgements
 
-This project is intended for educational purposes as part of the *Mining Massive Data Sets* course.
-You may reuse ideas and code with proper attribution.
-
-
+We would like to thank **M.Sc. Nguyen Thanh An** and the
+**Faculty of Information Technology – Ton Duc Thang University** for their guidance, lectures and support throughout the course.
